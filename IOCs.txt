@@ -1,0 +1,20 @@
+### LummaC2 Indicators of Compromise (IOCs) ###
+
+[Domains - C2 Server]
+frequentlydecide.shop
+shivering-tight.shop
+scared-curious.shop
+wriggleregisterycos.pw
+tirechinecarpett.pw
+musclefarelongea.pw
+fanlumpactiras.pw
+
+[Strings/Identifiers]
+Malware Family: LummaC2
+Build Date: 28/11/2023
+Telegram: @lummanowork
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36...
+
+[Behavioral Artifacts]
+Path: C:\Windows\System32\wow64log.dll (Anti-Analysis check)
+Process: WerFault.exe (Triggered on crash/injection failure)
